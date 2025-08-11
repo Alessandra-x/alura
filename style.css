@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Mountains+of+Christmas&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: #000000;
+    color: #f6f6f6;
+}
+
+.titulo-destaque {
+     color: #22d4fd;
+}
+
+.apresentacao {
+    margin: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.apresentacao_imagem{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.apresentacao_conteudo {
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.apresentacao_conteudo_titulo {
+    font-size: 36px;
+    font-family: 'krona one', sans-serif;
+    color: rgb(255, 0, 212);
+    
+
+}
+.apresentacao_conteudo_texto {
+    font-size: 20px;
+    
+    
+}
+
+
+.botoes{
+    
+    display: flex;
+    gap: 16px;
+   justify-content: space-between;
+   align-items: center;
+   flex-direction: column;
+
+}
+
+.links{
+    font-family: 'krona One', sans-serif;
+    font-weight: 400px;
+
+}
+.bottom{
+    background-color: #22d4fd;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 16px;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.bottom:hover{
+    background-color: #fffdfd;
+     
+   
+}
+
+
